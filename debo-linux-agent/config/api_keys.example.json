@@ -1,0 +1,41 @@
+{
+  "comment": "Debo Cloud Integration API Keys - Rename to api_keys.json and add your credentials",
+  "aws": {
+    "access_key_id": "YOUR_AWS_ACCESS_KEY_ID",
+    "secret_access_key": "YOUR_AWS_SECRET_ACCESS_KEY",
+    "default_region": "us-east-1"
+  },
+  "azure": {
+    "subscription_id": "YOUR_AZURE_SUBSCRIPTION_ID",
+    "tenant_id": "YOUR_AZURE_TENANT_ID",
+    "client_id": "YOUR_AZURE_CLIENT_ID",
+    "client_secret": "YOUR_AZURE_CLIENT_SECRET"
+  },
+  "gcp": {
+    "project_id": "YOUR_GCP_PROJECT_ID",
+    "credentials_path": "~/.config/gcloud/application_default_credentials.json"
+  },
+  "digitalocean": {
+    "api_token": "YOUR_DIGITALOCEAN_API_TOKEN"
+  },
+  "linode": {
+    "api_token": "YOUR_LINODE_API_TOKEN"
+  },
+  "vultr": {
+    "api_key": "YOUR_VULTR_API_KEY"
+  },
+  "oracle": {
+    "user_ocid": "YOUR_ORACLE_USER_OCID",
+    "fingerprint": "YOUR_ORACLE_KEY_FINGERPRINT",
+    "key_file": "~/.oci/oci_api_key.pem",
+    "tenancy_ocid": "YOUR_ORACLE_TENANCY_OCID",
+    "region": "us-ashburn-1"
+  },
+  "notes": {
+    "aws": "Get credentials from AWS IAM Console: https://console.aws.amazon.com/iam/",
+    "azure": "Get credentials from Azure Portal: https://portal.azure.com/",
+    "gcp": "Setup gcloud CLI and run: gcloud auth application-default login",
+    "digitalocean": "Generate token at: https://cloud.digitalocean.com/account/api/tokens",
+    "security": "NEVER commit api_keys.json to version control! It's in .gitignore for safety."
+  }
+}

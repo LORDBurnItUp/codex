@@ -1,0 +1,511 @@
+{
+  "distributions": [
+    {
+      "id": "slackware",
+      "name": "Slackware",
+      "year": 1993,
+      "family": "Independent",
+      "description": "The oldest surviving Linux distribution. Known for simplicity, stability, and adherence to Unix principles. Minimal hand-holding, maximum control.",
+      "use_cases": [
+        "Learning Linux internals and system administration",
+        "Users who want complete control over their system",
+        "Servers requiring long-term stability",
+        "Minimalist systems without unnecessary bloat"
+      ],
+      "difficulty": "Advanced",
+      "package_manager": "pkgtool/slackpkg",
+      "init_system": "SysV init",
+      "desktop_default": "None (user choice)",
+      "website": "http://www.slackware.com/",
+      "download_url": "http://www.slackware.com/getslack/",
+      "recommended_for": ["Advanced users", "Sysadmins", "Purists"]
+    },
+    {
+      "id": "debian",
+      "name": "Debian",
+      "year": 1993,
+      "family": "Debian",
+      "description": "The universal operating system. Rock-solid stability, massive package repository, and the foundation for Ubuntu and hundreds of other distros. Community-driven excellence.",
+      "use_cases": [
+        "Servers requiring maximum stability and security",
+        "Development environments",
+        "Desktop systems for experienced users",
+        "Foundation for custom distributions"
+      ],
+      "difficulty": "Intermediate",
+      "package_manager": "APT (dpkg)",
+      "init_system": "systemd",
+      "desktop_default": "GNOME (multiple options)",
+      "website": "https://www.debian.org/",
+      "download_url": "https://www.debian.org/distrib/",
+      "recommended_for": ["Sysadmins", "Developers", "Privacy advocates"]
+    },
+    {
+      "id": "redhat",
+      "name": "Red Hat Enterprise Linux (RHEL)",
+      "year": 1994,
+      "family": "Red Hat",
+      "description": "The gold standard for enterprise Linux. Backed by Red Hat (IBM), offering commercial support, certification, and enterprise-grade stability.",
+      "use_cases": [
+        "Enterprise production servers",
+        "Mission-critical applications",
+        "Organizations requiring commercial support",
+        "Compliance and certification requirements"
+      ],
+      "difficulty": "Intermediate",
+      "package_manager": "DNF/YUM (RPM)",
+      "init_system": "systemd",
+      "desktop_default": "GNOME",
+      "website": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+      "download_url": "https://developers.redhat.com/products/rhel/download",
+      "recommended_for": ["Enterprises", "Organizations", "Production environments"]
+    },
+    {
+      "id": "suse",
+      "name": "SUSE Linux Enterprise",
+      "year": 1994,
+      "family": "SUSE",
+      "description": "European enterprise Linux powerhouse. Known for YaST configuration tool, excellent SAP support, and enterprise reliability.",
+      "use_cases": [
+        "Enterprise environments, especially in Europe",
+        "SAP deployments",
+        "Large-scale infrastructure",
+        "Organizations wanting an alternative to RHEL"
+      ],
+      "difficulty": "Intermediate",
+      "package_manager": "Zypper (RPM)",
+      "init_system": "systemd",
+      "desktop_default": "KDE/GNOME",
+      "website": "https://www.suse.com/",
+      "download_url": "https://www.suse.com/download/",
+      "recommended_for": ["Enterprises", "SAP users", "European organizations"]
+    },
+    {
+      "id": "gentoo",
+      "name": "Gentoo",
+      "year": 2002,
+      "family": "Independent",
+      "description": "The ultimate customization platform. Compile everything from source with your exact specifications. Maximum performance, maximum effort.",
+      "use_cases": [
+        "Performance-critical systems",
+        "Learning system-level Linux",
+        "Custom-built systems for specific hardware",
+        "Users who want complete optimization"
+      ],
+      "difficulty": "Expert",
+      "package_manager": "Portage (emerge)",
+      "init_system": "OpenRC/systemd",
+      "desktop_default": "None (compile your own)",
+      "website": "https://www.gentoo.org/",
+      "download_url": "https://www.gentoo.org/downloads/",
+      "recommended_for": ["Power users", "Performance enthusiasts", "Learning"]
+    },
+    {
+      "id": "arch",
+      "name": "Arch Linux",
+      "year": 2002,
+      "family": "Arch",
+      "description": "The bleeding-edge rolling release distro. Simple, lightweight, and highly customizable. The legendary Arch Wiki is the best Linux documentation anywhere.",
+      "use_cases": [
+        "Developers wanting latest software",
+        "DIY enthusiasts who want to build their perfect system",
+        "Users who want a minimal, fast system",
+        "Learning modern Linux"
+      ],
+      "difficulty": "Advanced",
+      "package_manager": "pacman",
+      "init_system": "systemd",
+      "desktop_default": "None (user choice)",
+      "website": "https://archlinux.org/",
+      "download_url": "https://archlinux.org/download/",
+      "recommended_for": ["Advanced users", "Developers", "Customization enthusiasts"]
+    },
+    {
+      "id": "ubuntu",
+      "name": "Ubuntu",
+      "year": 2004,
+      "family": "Debian",
+      "description": "The most popular Linux desktop distro. User-friendly, well-supported, and backed by Canonical. The gateway drug to Linux for millions.",
+      "use_cases": [
+        "Desktop Linux for beginners",
+        "Development workstations",
+        "Cloud servers (extremely popular)",
+        "General-purpose computing"
+      ],
+      "difficulty": "Beginner",
+      "package_manager": "APT (dpkg)",
+      "init_system": "systemd",
+      "desktop_default": "GNOME",
+      "website": "https://ubuntu.com/",
+      "download_url": "https://ubuntu.com/download",
+      "recommended_for": ["Beginners", "Developers", "Desktop users"]
+    },
+    {
+      "id": "fedora",
+      "name": "Fedora",
+      "year": 2003,
+      "family": "Red Hat",
+      "description": "Red Hat's community-driven cutting-edge distro. Testing ground for RHEL, always featuring the latest tech and innovations.",
+      "use_cases": [
+        "Developers wanting cutting-edge tools",
+        "Testing new Linux technologies",
+        "Workstations for developers and creators",
+        "Users who want newer software than Debian/Ubuntu"
+      ],
+      "difficulty": "Intermediate",
+      "package_manager": "DNF (RPM)",
+      "init_system": "systemd",
+      "desktop_default": "GNOME",
+      "website": "https://getfedora.org/",
+      "download_url": "https://getfedora.org/",
+      "recommended_for": ["Developers", "Early adopters", "Red Hat ecosystem"]
+    },
+    {
+      "id": "centos",
+      "name": "CentOS Stream",
+      "year": 2004,
+      "family": "Red Hat",
+      "description": "Rolling release preview of RHEL. Community-driven, enterprise-focused. Now CentOS Stream is the upstream for RHEL.",
+      "use_cases": [
+        "Development/testing for RHEL deployments",
+        "Server environments without commercial support needs",
+        "Learning RHEL ecosystem",
+        "Contributing to enterprise Linux development"
+      ],
+      "difficulty": "Intermediate",
+      "package_manager": "DNF/YUM (RPM)",
+      "init_system": "systemd",
+      "desktop_default": "GNOME",
+      "website": "https://www.centos.org/",
+      "download_url": "https://www.centos.org/download/",
+      "recommended_for": ["Developers", "Testing environments", "Learning RHEL"]
+    },
+    {
+      "id": "opensuse",
+      "name": "openSUSE",
+      "year": 2005,
+      "family": "SUSE",
+      "description": "Community version of SUSE. Offers both stable (Leap) and rolling (Tumbleweed) releases. Fantastic YaST configuration tool.",
+      "use_cases": [
+        "Desktop users wanting stability (Leap) or bleeding-edge (Tumbleweed)",
+        "System administrators who love YaST",
+        "Development and testing",
+        "Users wanting a polished KDE experience"
+      ],
+      "difficulty": "Beginner-Intermediate",
+      "package_manager": "Zypper (RPM)",
+      "init_system": "systemd",
+      "desktop_default": "KDE Plasma",
+      "website": "https://www.opensuse.org/",
+      "download_url": "https://get.opensuse.org/",
+      "recommended_for": ["Desktop users", "KDE fans", "Developers"]
+    },
+    {
+      "id": "mint",
+      "name": "Linux Mint",
+      "year": 2006,
+      "family": "Debian",
+      "description": "The most user-friendly Linux distro. Based on Ubuntu, with a Windows-like interface. Perfect for refugees from Windows.",
+      "use_cases": [
+        "Windows users switching to Linux",
+        "Users wanting a familiar, easy desktop",
+        "Non-technical users",
+        "Office and home computing"
+      ],
+      "difficulty": "Beginner",
+      "package_manager": "APT (dpkg)",
+      "init_system": "systemd",
+      "desktop_default": "Cinnamon",
+      "website": "https://linuxmint.com/",
+      "download_url": "https://linuxmint.com/download.php",
+      "recommended_for": ["Windows refugees", "Beginners", "Home users"]
+    },
+    {
+      "id": "elementary",
+      "name": "elementary OS",
+      "year": 2011,
+      "family": "Debian",
+      "description": "Beautiful, MacOS-like Linux experience. Polished, elegant, and user-friendly. For users who appreciate design and simplicity.",
+      "use_cases": [
+        "MacOS users switching to Linux",
+        "Users who value aesthetics and UX",
+        "Creative professionals",
+        "Desktop users wanting a premium experience"
+      ],
+      "difficulty": "Beginner",
+      "package_manager": "APT (dpkg)",
+      "init_system": "systemd",
+      "desktop_default": "Pantheon",
+      "website": "https://elementary.io/",
+      "download_url": "https://elementary.io/",
+      "recommended_for": ["MacOS refugees", "Designers", "Beginners"]
+    },
+    {
+      "id": "manjaro",
+      "name": "Manjaro",
+      "year": 2011,
+      "family": "Arch",
+      "description": "Arch Linux made accessible. Rolling release with pre-configured desktop, easier installation, and delayed package updates for stability.",
+      "use_cases": [
+        "Users wanting Arch without the complexity",
+        "Desktop users wanting latest software",
+        "Gaming on Linux",
+        "Stepping stone to Arch Linux"
+      ],
+      "difficulty": "Beginner-Intermediate",
+      "package_manager": "pacman",
+      "init_system": "systemd",
+      "desktop_default": "KDE/GNOME/XFCE",
+      "website": "https://manjaro.org/",
+      "download_url": "https://manjaro.org/download/",
+      "recommended_for": ["Intermediate users", "Gamers", "Desktop users"]
+    },
+    {
+      "id": "kali",
+      "name": "Kali Linux",
+      "year": 2013,
+      "family": "Debian",
+      "description": "The ultimate penetration testing and security auditing platform. 600+ pre-installed security tools. For ethical hackers and security professionals.",
+      "use_cases": [
+        "Penetration testing and security auditing",
+        "Cybersecurity training and education",
+        "Forensics and incident response",
+        "Security research"
+      ],
+      "difficulty": "Advanced",
+      "package_manager": "APT (dpkg)",
+      "init_system": "systemd",
+      "desktop_default": "XFCE",
+      "website": "https://www.kali.org/",
+      "download_url": "https://www.kali.org/get-kali/",
+      "recommended_for": ["Security professionals", "Ethical hackers", "Researchers"]
+    },
+    {
+      "id": "popos",
+      "name": "Pop!_OS",
+      "year": 2017,
+      "family": "Debian",
+      "description": "System76's Ubuntu-based distro optimized for creators and developers. Excellent NVIDIA support, tiling window management, and productivity focus.",
+      "use_cases": [
+        "Developers and software engineers",
+        "Data scientists and ML engineers",
+        "Content creators and gamers",
+        "NVIDIA GPU users"
+      ],
+      "difficulty": "Beginner",
+      "package_manager": "APT (dpkg)",
+      "init_system": "systemd",
+      "desktop_default": "COSMIC (based on GNOME)",
+      "website": "https://pop.system76.com/",
+      "download_url": "https://pop.system76.com/",
+      "recommended_for": ["Developers", "Gamers", "NVIDIA users"]
+    },
+    {
+      "id": "rocky",
+      "name": "Rocky Linux",
+      "year": 2021,
+      "family": "Red Hat",
+      "description": "RHEL-compatible community distro created after CentOS changes. 1:1 binary compatible with RHEL. The spiritual successor to CentOS.",
+      "use_cases": [
+        "Production servers (RHEL alternative)",
+        "Organizations leaving CentOS",
+        "Enterprise environments without support contracts",
+        "Learning/testing RHEL deployments"
+      ],
+      "difficulty": "Intermediate",
+      "package_manager": "DNF (RPM)",
+      "init_system": "systemd",
+      "desktop_default": "GNOME",
+      "website": "https://rockylinux.org/",
+      "download_url": "https://rockylinux.org/download",
+      "recommended_for": ["Enterprises", "Server deployments", "CentOS refugees"]
+    },
+    {
+      "id": "alma",
+      "name": "AlmaLinux",
+      "year": 2021,
+      "family": "Red Hat",
+      "description": "Another RHEL-compatible distro, backed by CloudLinux. Community-owned, 1:1 RHEL compatibility. Production-ready and free forever.",
+      "use_cases": [
+        "Production servers (RHEL alternative)",
+        "Cloud deployments",
+        "Enterprise environments",
+        "Organizations wanting RHEL compatibility"
+      ],
+      "difficulty": "Intermediate",
+      "package_manager": "DNF (RPM)",
+      "init_system": "systemd",
+      "desktop_default": "GNOME",
+      "website": "https://almalinux.org/",
+      "download_url": "https://almalinux.org/get-almalinux/",
+      "recommended_for": ["Enterprises", "Server deployments", "Cloud environments"]
+    },
+    {
+      "id": "endeavouros",
+      "name": "EndeavourOS",
+      "year": 2019,
+      "family": "Arch",
+      "description": "Community-driven Arch installer with minimal bloat. Almost pure Arch but with a friendly installer and helpful community.",
+      "use_cases": [
+        "Users wanting pure Arch with easier installation",
+        "Learning Arch Linux",
+        "Desktop users wanting rolling release",
+        "Former Antergos users"
+      ],
+      "difficulty": "Intermediate-Advanced",
+      "package_manager": "pacman",
+      "init_system": "systemd",
+      "desktop_default": "User choice during install",
+      "website": "https://endeavouros.com/",
+      "download_url": "https://endeavouros.com/latest-release/",
+      "recommended_for": ["Arch enthusiasts", "Intermediate users", "Desktop users"]
+    },
+    {
+      "id": "void",
+      "name": "Void Linux",
+      "year": 2008,
+      "family": "Independent",
+      "description": "Independent rolling release with runit init system. Minimal, fast, and uses its own package manager (xbps). For those who want something different.",
+      "use_cases": [
+        "Users wanting non-systemd alternative",
+        "Minimalist systems",
+        "Learning alternative init systems",
+        "Fast, lightweight desktops"
+      ],
+      "difficulty": "Advanced",
+      "package_manager": "xbps",
+      "init_system": "runit",
+      "desktop_default": "None (user choice)",
+      "website": "https://voidlinux.org/",
+      "download_url": "https://voidlinux.org/download/",
+      "recommended_for": ["Advanced users", "systemd-free advocates", "Minimalists"]
+    },
+    {
+      "id": "nixos",
+      "name": "NixOS",
+      "year": 2003,
+      "family": "Independent",
+      "description": "Revolutionary declarative Linux distro. Define your entire system in configuration files. Reproducible, rollback-able, and mind-bending.",
+      "use_cases": [
+        "Reproducible development environments",
+        "Infrastructure as code enthusiasts",
+        "Users wanting system rollback capabilities",
+        "Complex multi-user systems"
+      ],
+      "difficulty": "Expert",
+      "package_manager": "Nix",
+      "init_system": "systemd",
+      "desktop_default": "User choice",
+      "website": "https://nixos.org/",
+      "download_url": "https://nixos.org/download.html",
+      "recommended_for": ["DevOps engineers", "Advanced users", "Infrastructure enthusiasts"]
+    },
+    {
+      "id": "alpine",
+      "name": "Alpine Linux",
+      "year": 2005,
+      "family": "Independent",
+      "description": "Ultra-lightweight, security-focused distro. Used extensively in Docker containers. musl libc and BusyBox make it incredibly small.",
+      "use_cases": [
+        "Docker containers and microservices",
+        "Embedded systems",
+        "Security-focused deployments",
+        "Resource-constrained environments"
+      ],
+      "difficulty": "Advanced",
+      "package_manager": "apk",
+      "init_system": "OpenRC",
+      "desktop_default": "None (server-focused)",
+      "website": "https://alpinelinux.org/",
+      "download_url": "https://alpinelinux.org/downloads/",
+      "recommended_for": ["Container users", "DevOps", "Embedded systems"]
+    },
+    {
+      "id": "zorin",
+      "name": "Zorin OS",
+      "year": 2009,
+      "family": "Debian",
+      "description": "Designed specifically for Windows refugees. Beautiful, professional, and includes Windows software compatibility via Wine.",
+      "use_cases": [
+        "Windows users switching to Linux",
+        "Business/office environments",
+        "Schools and education",
+        "Users wanting familiar Windows-like interface"
+      ],
+      "difficulty": "Beginner",
+      "package_manager": "APT (dpkg)",
+      "init_system": "systemd",
+      "desktop_default": "GNOME (customized)",
+      "website": "https://zorin.com/os/",
+      "download_url": "https://zorin.com/os/download/",
+      "recommended_for": ["Windows refugees", "Businesses", "Beginners"]
+    },
+    {
+      "id": "mx",
+      "name": "MX Linux",
+      "year": 2014,
+      "family": "Debian",
+      "description": "Consistently ranked #1 on DistroWatch. Efficient, reliable, and packed with custom tools. Great balance of user-friendliness and power.",
+      "use_cases": [
+        "Reviving older hardware",
+        "Stable desktop environment",
+        "Users wanting pre-configured system with lots of tools",
+        "General-purpose computing"
+      ],
+      "difficulty": "Beginner-Intermediate",
+      "package_manager": "APT (dpkg)",
+      "init_system": "systemd/SysV",
+      "desktop_default": "XFCE",
+      "website": "https://mxlinux.org/",
+      "download_url": "https://mxlinux.org/download-links/",
+      "recommended_for": ["Desktop users", "Older hardware", "Power users"]
+    },
+    {
+      "id": "garuda",
+      "name": "Garuda Linux",
+      "year": 2020,
+      "family": "Arch",
+      "description": "Performance-tuned Arch-based distro with stunning visuals. Pre-configured for gaming, includes performance tweaks and eye-candy.",
+      "use_cases": [
+        "Gaming on Linux",
+        "Users wanting beautiful, fast desktop",
+        "Performance enthusiasts",
+        "Arch without the hassle"
+      ],
+      "difficulty": "Beginner-Intermediate",
+      "package_manager": "pacman",
+      "init_system": "systemd",
+      "desktop_default": "KDE/GNOME/others",
+      "website": "https://garudalinux.org/",
+      "download_url": "https://garudalinux.org/downloads.html",
+      "recommended_for": ["Gamers", "Desktop users", "Performance enthusiasts"]
+    }
+  ],
+  "distribution_families": {
+    "Debian": {
+      "description": "APT package management, .deb packages, huge software repositories",
+      "strengths": ["Stability", "Package availability", "Community support"],
+      "package_format": "deb"
+    },
+    "Red Hat": {
+      "description": "RPM package management, enterprise focus, commercial support available",
+      "strengths": ["Enterprise support", "Certification", "Stability"],
+      "package_format": "rpm"
+    },
+    "Arch": {
+      "description": "Rolling release, cutting-edge software, minimalist approach",
+      "strengths": ["Latest software", "Customization", "Documentation (Wiki)"],
+      "package_format": "pkg.tar.zst"
+    },
+    "SUSE": {
+      "description": "RPM-based, YaST configuration tool, enterprise and community editions",
+      "strengths": ["YaST tool", "Enterprise support", "Rolling and stable options"],
+      "package_format": "rpm"
+    },
+    "Independent": {
+      "description": "Unique approaches, custom package managers, different philosophies",
+      "strengths": ["Innovation", "Flexibility", "Learning opportunities"],
+      "package_format": "varies"
+    }
+  }
+}

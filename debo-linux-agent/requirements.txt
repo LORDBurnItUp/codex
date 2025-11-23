@@ -1,0 +1,34 @@
+# Debo - Linux Installation Agent Requirements
+# Most functionality uses Python standard library only!
+# These are optional dependencies for enhanced features
+
+# Core (all optional, using stdlib alternatives)
+# No required dependencies!
+
+# Optional: Enhanced CLI colors (Debo has built-in color support)
+# colorama>=0.4.6
+
+# Optional: HTTP requests for downloads (can use urllib from stdlib)
+# requests>=2.31.0
+
+# Optional: Better JSON handling (using stdlib json)
+# ujson>=5.8.0
+
+# Optional: Progress bars for downloads
+# tqdm>=4.66.0
+
+# Cloud Provider CLIs (install separately via your package manager)
+# These are system packages, not Python packages:
+# - aws-cli (AWS)
+# - azure-cli (Azure)
+# - google-cloud-sdk (GCP)
+# - doctl (DigitalOcean)
+
+# Development dependencies
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.5.0
+
+# Note: Debo is designed to work with Python 3.8+ standard library
+# No additional packages are strictly required!
